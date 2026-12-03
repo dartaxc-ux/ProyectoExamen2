@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rheus transforma tareas repetitivas en sistemas inteligentes para ayudar a las empresas a crecer.">
+    <meta name="theme-color" content="#08080b">
+    <title>Rheus | Automatización inteligente</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header" id="home">
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a class="logo" href="#home" aria-label="Rheus, inicio">rheus<span class="logo-dot">.</span></a>
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-menu">
+                <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+            </button>
+            <ul class="nav-links" id="primary-menu">
+                <li><a href="#solutions">Soluciones</a></li>
+                <li><a href="#process">Proceso</a></li>
+                <li><a href="#gallery">Tecnología</a></li>
+                <li><a href="#catalog">Servicios</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section exercise-one" aria-labelledby="exercise-one-title">
+            <div class="section-heading">
+                <p class="eyebrow">Práctica de JavaScript</p>
+                <h2 id="exercise-one-title">Ejercicio 1</h2>
+                <p>Selecciona un color para cambiar el círculo.</p>
+            </div>
+            <div class="exercise-circle" id="exercise-circle" aria-label="Círculo de color verde"></div>
+            <div class="exercise-buttons">
+                <button class="button exercise-button" id="green-button" type="button">Verde</button>
+                <button class="button exercise-button" id="blue-button" type="button">Azul</button>
+                <button class="button exercise-button" id="red-button" type="button">Rojo</button>
+            </div>
+        </section>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-text">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> Automatización inteligente para empresas</p>
+                <h1 id="hero-title">Menos tareas.<br><span class="highlight">Más posibilidades.</span></h1>
+                <p>Diseñamos sistemas inteligentes que liberan tiempo y simplifican los procesos de tu negocio.</p>
+                <a class="button" href="#contact">Hablemos <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+            </div>
+            <div class="hero-visual">
+                <img class="hero-image" src="images/hero-image.avif" alt="Representación visual de estructuras matemáticas y tecnología">
+                <div class="hero-note">
+                    <span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>
+                    <span>Procesos más claros, equipos más libres.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section solutions-section" id="solutions" aria-labelledby="solutions-title">
+            <div class="section-heading">
+                <p class="eyebrow">Lo que hacemos</p>
+                <h2 id="solutions-title">Tecnología que trabaja contigo.</h2>
+                <p>Soluciones prácticas para quitar fricción a las tareas cotidianas de tu empresa.</p>
+            </div>
+            <div class="cards">
+                <article class="card">
+                    <span class="material-symbols-outlined card-icon" aria-hidden="true">smart_toy</span>
+                    <h3>Atención inteligente</h3>
+                    <p>Automatiza consultas frecuentes y ofrece respuestas ágiles a tus clientes.</p>
+                </article>
+                <article class="card">
+                    <span class="material-symbols-outlined card-icon" aria-hidden="true">hub</span>
+                    <h3>Procesos conectados</h3>
+                    <p>Une tus herramientas y elimina tareas manuales del día a día.</p>
+                </article>
+                <article class="card">
+                    <span class="material-symbols-outlined card-icon" aria-hidden="true">speed</span>
+                    <h3>Operaciones eficientes</h3>
+                    <p>Organiza pedidos, información y tareas para centrarte en crecer.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section process-section" id="process" aria-labelledby="process-title">
+            <div class="section-heading">
+                <p class="eyebrow">Una ruta sencilla</p>
+                <h2 id="process-title">De la tarea repetitiva al tiempo recuperado.</h2>
+                <p>Trabajamos contigo en tres etapas para que cada mejora tenga un propósito.</p>
+            </div>
+            <ol class="steps">
+                <li>
+                    <span class="step-number">01</span>
+                    <div><h3>Analizamos</h3><p>Revisamos tus procesos para detectar tareas repetitivas y oportunidades de mejora.</p></div>
+                </li>
+                <li>
+                    <span class="step-number">02</span>
+                    <div><h3>Diseñamos</h3><p>Preparamos un sistema adaptado a las herramientas y necesidades de tu empresa.</p></div>
+                </li>
+                <li>
+                    <span class="step-number">03</span>
+                    <div><h3>Optimizamos</h3><p>Probamos los flujos y los ajustamos para acompañar el crecimiento de tu negocio.</p></div>
+                </li>
+            </ol>
+            <div class="table-wrapper">
+                <table class="comparison-table">
+                    <caption>El cambio que aporta la automatización</caption>
+                    <thead><tr><th scope="col">Área</th><th scope="col">Proceso manual</th><th scope="col">Con Rheus</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Atención al cliente</th><td>Respuestas una a una</td><td>Consultas frecuentes automatizadas</td></tr>
+                        <tr><th scope="row">Gestión de pedidos</th><td>Copiar datos entre herramientas</td><td>Información conectada</td></tr>
+                        <tr><th scope="row">Informes</th><td>Recopilación manual</td><td>Datos organizados en un flujo</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+            <div class="section-heading">
+                <p class="eyebrow">Ideas en movimiento</p>
+                <h2 id="gallery-title">Tecnología y visión.</h2>
+                <p>Un vistazo a los conceptos que inspiran nuestro trabajo: conexión, creatividad e innovación.</p>
+            </div>
+            <div class="gallery">
+                <figure class="gallery-item"><img src="images/gallery-01.avif" alt="Placa electrónica con componentes tecnológicos" loading="lazy"><figcaption>Ingeniería digital</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-02.avif" alt="Planeta Tierra iluminado desde el espacio" loading="lazy"><figcaption>Conexión global</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-03.avif" alt="Equipo trabajando en soluciones tecnológicas" loading="lazy"><figcaption>Colaboración</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-04.avif" alt="Ordenador portátil utilizado para trabajo digital" loading="lazy"><figcaption>Trabajo conectado</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-05.avif" alt="Personas colaborando en un proyecto digital" loading="lazy"><figcaption>Ideas en acción</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-06.avif" alt="Representación abstracta de seguridad informática" loading="lazy"><figcaption>Seguridad digital</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-07.avif" alt="Instalación inmersiva de luces y tecnología" loading="lazy"><figcaption>Nuevas perspectivas</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-08.avif" alt="Robot como ejemplo de tecnología avanzada" loading="lazy"><figcaption>Inteligencia artificial</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-09.avif" alt="Personas colaborando alrededor de un ordenador" loading="lazy"><figcaption>Equipos eficientes</figcaption></figure>
+                <figure class="gallery-item"><img src="images/gallery-10.avif" alt="Espacio de trabajo dedicado a la innovación digital" loading="lazy"><figcaption>Innovación constante</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="section catalog-section" id="catalog" aria-labelledby="catalog-title">
+            <div class="section-heading">
+                <p class="eyebrow">Catálogo editable</p>
+                <h2 id="catalog-title">Soluciones Rheus.</h2>
+                <p>Consulta, añade, modifica o elimina los servicios de ejemplo de la web. Los cambios se guardan en este navegador.</p>
+            </div>
+            <div class="catalog-layout">
+                <div class="catalog-list-panel">
+                    <div class="catalog-toolbar">
+                        <h3>Servicios disponibles</h3>
+                        <label class="search-field">
+                            <span class="material-symbols-outlined" aria-hidden="true">search</span>
+                            <span class="visually-hidden">Buscar servicios</span>
+                            <input id="service-search" type="search" placeholder="Buscar servicio..." autocomplete="off">
+                        </label>
+                    </div>
+                    <p class="catalog-feedback" id="catalog-feedback" role="status" aria-live="polite"></p>
+                    <div class="service-list" id="service-list" aria-live="polite"></div>
+                </div>
+
+                <form class="service-form" id="service-form">
+                    <div>
+                        <p class="eyebrow">Gestionar catálogo</p>
+                        <h3 id="form-title">Añadir un servicio</h3>
+                    </div>
+                    <input id="service-id" name="service-id" type="hidden">
+                    <label for="service-name">Nombre del servicio</label>
+                    <input id="service-name" name="service-name" type="text" maxlength="60" required placeholder="Ej. Automatización de citas">
+                    <label for="service-description">Descripción</label>
+                    <textarea id="service-description" name="service-description" rows="4" maxlength="220" required placeholder="Explica qué aporta este servicio."></textarea>
+                    <label for="service-category">Categoría</label>
+                    <select id="service-category" name="service-category" required>
+                        <option value="Automatización">Automatización</option>
+                        <option value="Integración">Integración</option>
+                        <option value="Análisis">Análisis</option>
+                    </select>
+                    <div class="form-actions">
+                        <button class="button" id="save-service" type="submit"><span class="material-symbols-outlined" aria-hidden="true">add</span> Guardar servicio</button>
+                        <button class="button button-secondary" id="cancel-edit" type="button" hidden>Cancelar</button>
+                    </div>
+                    <p class="form-note">Los datos se almacenan en formato JSON mediante el almacenamiento local del navegador.</p>
+                </form>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about" aria-labelledby="about-title">
+            <div class="about-aside">
+                <p class="eyebrow">Quiénes somos</p>
+                <h2 id="about-title">Sobre Rheus.</h2>
+                <p class="about-lead">No vendemos complejidad. Creamos claridad.</p>
+            </div>
+            <div class="about-content">
+                <p>Rheus nace con una idea: ayudar a las empresas a recuperar tiempo y trabajar de una forma más inteligente. Aplicamos la tecnología con un propósito claro y soluciones que se entienden.</p>
+                <ul class="values-list">
+                    <li><span class="material-symbols-outlined" aria-hidden="true">verified</span><span><strong>Fiabilidad</strong> Sistemas diseñados para aportar confianza.</span></li>
+                    <li><span class="material-symbols-outlined" aria-hidden="true">lightbulb</span><span><strong>Innovación</strong> Tecnología aplicada con un propósito claro.</span></li>
+                    <li><span class="material-symbols-outlined" aria-hidden="true">handshake</span><span><strong>Honestidad</strong> Soluciones realistas y expectativas claras.</span></li>
+                    <li><span class="material-symbols-outlined" aria-hidden="true">trending_up</span><span><strong>Impacto</strong> Más tiempo para las tareas que generan valor.</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+            <p class="eyebrow">Hablemos de tu proyecto</p>
+            <h2 id="contact-title">Tu próximo avance empieza aquí.</h2>
+            <p>Cada negocio tiene una oportunidad de mejorar. Hablemos de la tuya.</p>
+            <a class="button" href="mailto:info@rheus.es">Contactar con Rheus <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <a class="logo" href="#home">rheus<span class="logo-dot">.</span></a>
+            <p>Automatización inteligente para trabajar mejor.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegación del pie de página">
+            <a href="#solutions">Soluciones</a>
+            <a href="#process">Proceso</a>
+            <a href="#gallery">Tecnología</a>
+            <a href="#about">Nosotros</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+        <p class="copyright">© 2026 Rheus. Proyecto educativo.</p>
+    </footer>
+</body>
+
+</html>
